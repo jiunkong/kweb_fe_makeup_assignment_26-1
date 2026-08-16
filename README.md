@@ -65,12 +65,12 @@ npm start
 
 ## 구현 체크리스트
 
-- [ ] `GET /todos/:id` — 개별 할 일 데이터 조회 (선택적 사용)
-- [ ] `POST /todos` — 새로운 할 일 생성
-- [ ] `PATCH /todos/:id` — 할 일 완료 상태 토글
-- [ ] `DELETE /todos/:id` — 할 일 삭제
-- [ ] 스터디 회고 페이지 내용 작성 (`src/pages/ReviewPage.jsx` 수정)
-- [ ] 조건부 렌더링으로 탭 메뉴 완성 (정답 예시로 일부 제공)
+- [x] `GET /todos/:id` — 개별 할 일 데이터 조회 (선택적 사용)
+- [x] `POST /todos` — 새로운 할 일 생성
+- [x] `PATCH /todos/:id` — 할 일 완료 상태 토글
+- [x] `DELETE /todos/:id` — 할 일 삭제
+- [x] 스터디 회고 페이지 내용 작성 (`src/pages/ReviewPage.jsx` 수정)
+- [x] 조건부 렌더링으로 탭 메뉴 완성 (정답 예시로 일부 제공)
 
 > **Hint**: `src/api/todoApi.js`에 fetch 호출 로직을 먼저 확인한 후, 컴포넌트 동작을 살펴보세요.
 
@@ -81,8 +81,11 @@ npm start
 과제 수행 중 생성형 AI를 사용했다면, 사용한 부분과 프롬프트를 아래에 정확히 적어주세요.
 단, 스터디 회고 페이지의 내용과 PR 설명은 반드시 **본인이 직접** 작성해야 합니다.
 
-- (예시) `POST /todos`의 fetch 요청 작성에 참고 — 프롬프트: "fetch를 사용하여 json-server에 POST 요청을 보내는 방법은?"
--
+- App.jsx 탭 조건부 렌더링 개념 학습에 참고 — 프롬프트: "useState/useEffect/props 개념을 처음부터 설명해줘"
+- todoApi.js의 POST/PATCH/DELETE 함수 작성 패턴 학습에 참고 — 프롬프트: "createTodo(title)을 채워봐, 재료는 이러이러해" 형식의 단계별 가이드 받음 (코드는 직접 작성)
+- ${id} 템플릿 리터럴, JSON.stringify 문법 설명에 참고 — 프롬프트: "${id}는 뭐야?", "stringify 는 왜 필요해?"
+- TodoList.jsx의 map()/key 렌더링 개념 학습에 참고 — 프롬프트: "왜 key가 필요해?"
+- 회고 작성 시 키워드 정리 도움 받음(문장은 직접 작성)
 
 ## Disclaimer
 

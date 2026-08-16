@@ -5,18 +5,19 @@ const TodoInput = ({ onTodoAdded }) => {
   const [title, setTitle] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // TODO: 할 일 생성 처리 함수 구현
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!title.trim() || isSubmitting) return;
-
-    // 1. createTodo API 호출
-    // 2. 입력창 초기화 (setTitle(''))
-    // 3. 성공 시 onTodoAdded() 호출하여 목록 새로고침
-    console.log(`Create todo with title: ${title}`);
-    
-    // API 연동 후 호출되도록 수정하세요.
-    setTitle('');
+    setIsSubmitting(true);
+    try {
+      await createTodo(title);
+      setTitle('');
+      onTodoAdded(); // 목록 새로고침
+    } catch (error) {
+      console.error('할 일 생성에 실패했습니다:', error);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
